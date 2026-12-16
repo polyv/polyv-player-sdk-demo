@@ -2,6 +2,13 @@
 
 SDK 的版本变更说明
 
+## Version 2.11.1
+变更与修复
+1. macOS：清理已废弃的私有符号
+2. macOS：构建工具链升级至 Xcode 16.4
+3. macOS：最低支持版本调整为 Intel（x86_64）macOS 10.15、Apple Silicon（ARM64）macOS 13.0
+4. E_HTTP_MAX 定义值修改
+
 ## Version 2.11.0
 新特性
 1. 新增接口PLVSetVrmPrivateOsd, 可关闭VRM12/13默认水印, 仅支持原生使用
